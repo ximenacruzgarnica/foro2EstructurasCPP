@@ -26,3 +26,8 @@ Selecciona el producto:  2
 
 Palomitas: $10
 
+## Datos del estudiante
+Nombre: Ximena Cruz Garnica
+Matrícula: s25018107
+Fecha: 06/10/2025
+
